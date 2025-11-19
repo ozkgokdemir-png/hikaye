@@ -1,0 +1,5 @@
+{
+  "name": "Muse: Visual Storyteller",
+  "description": "Upload an image to inspire a story. AI analyzes the scene and ghostwrites an opening paragraph, narrating it with an expressive voice.",
+  "requestFramePermissions": []
+}
